@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday 💖</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.4);
+      padding: 40px;
+      border-radius: 20px;
+      max-width: 500px;
+      box-shadow: 0 0 25px rgba(255,255,255,0.2);
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: normal;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 20px;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 25px;
+      font-size: 18px;
+      cursor: pointer;
+      background-color: #ff4d6d;
+      color: white;
+    }
+
+    button:hover {
+      background-color: #ff1e4d;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>🎉 Happy Birthday</h1>
+    <h2 id="name">Ashish💫</h2>
+
+    <p id="message">
+      I made something special for you.<br>
+      Click the button below 🎁
+    </p>
+
+    <button onclick="playSong()">Play Song 🎵</button>
+    <br>
+    <button onclick="showWish()">Open Your Wish 💖</button>
+
+    <audio id="bgm">
+      <source src="song.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script>
+    function playSong() {
+      document.getElementById("bgm").play();
+    }
+
+    function showWish() {
+      document.getElementById("message").innerHTML =
+        "Some people quietly make things better just by being around ✨<br><br>" +
+        "I hope today makes you smile the way you make others smile 😊<br><br>" +
+        "Wishing you calm days, happy moments,<br>and everything you deserve 💙<br><br>" +
+        "Happy Birthday 🎂";
+    }
+
+    // 👉 Change his name here
+    document.getElementById("name").innerHTML = "Ashish 💫";
+  </script>
+
+</body>
+</html>
